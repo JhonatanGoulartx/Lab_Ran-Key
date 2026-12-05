@@ -1,0 +1,29 @@
+k
+# Ambientes virtuais em qualquer pasta
+**/.venv/
+**/venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Credenciais e chaves
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+secrets/
+
+# Arquivos gerados durante os testes
+*.enc
+*.restaurado.txt
+*.log
+log.txt
+
+# Arquivos temporários
+*.tmp
+.DS_Store
+
